@@ -1,0 +1,6 @@
+aws_region   = "ap-southeast-1"
+project_name = "xbrain-cpu-alarm-lab"
+alert_email  = "student@example.com"
+
+# Optional: set true if you want the instance to generate CPU load and trigger the alarm.
+enable_cpu_stress_test = true
